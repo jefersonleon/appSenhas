@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "598330568333",
+    "firebase_url": "https://appsenhas-7ae90-default-rtdb.firebaseio.com",
+    "project_id": "appsenhas-7ae90",
+    "storage_bucket": "appsenhas-7ae90.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:598330568333:android:65bf257cfa2612c2837cc4",
+        "android_client_info": {
+          "package_name": "br.ulbra.appsenhas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCf_tLs32W1AxoYvtZwJjKH5fFz04VEkbM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
